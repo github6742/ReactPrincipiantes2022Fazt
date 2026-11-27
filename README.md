@@ -1,3 +1,8 @@
+# link https://www.youtube.com/watch?v=rLoWMU4L_qE
+# Curso de Reactjs desde Cero para principiantes 2022
+# canal youtube: FAZT
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
